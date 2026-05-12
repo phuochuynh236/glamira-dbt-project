@@ -1,0 +1,10 @@
+
+target/
+dbt_packages/
+logs/
+.env
+venv/
+dbt-env/
+__pycache__/
+.DS_Store
+*.json

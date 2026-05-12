@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    database: glamira-data-project-489610
+    schema: raw
+    tables:
+      - name: events
+        identifier: raw_events
+      - name: locations
+        identifier: ip_location
+      - name: products
+        identifier: product
